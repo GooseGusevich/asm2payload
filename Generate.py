@@ -38,7 +38,7 @@ instructions = ""
 for dec in encoding:
     instructions += "\\x{0:02x}".format(int(dec)).rstrip("\n")
 
-print(name_payload, "= (\"" + instructions + "\")")
+print(name_payload, "= b\"" + instructions + "\"")
 
 hits = [(i, b) for i, b in enumerate(encoding) if b in badchars]
 print("[+] Clean" if not hits else
