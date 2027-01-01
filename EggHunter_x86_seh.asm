@@ -1,3 +1,4 @@
+#EggHunter_x86_seh
 start:
     jmp get_seh_address                 # jump to get_seh_address
 build_exception_record:
