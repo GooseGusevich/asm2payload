@@ -38,7 +38,11 @@ instructions = ""
 for dec in encoding:
     instructions += "\\x{0:02x}".format(int(dec)).rstrip("\n")
 
+print(f'[+]------------------------------------------[+]')
 print(name_payload, "= b\"" + instructions + "\"")
+print(f'[+]------------------------------------------[+]')
+print(f"[+] Payload size: {len(encoding)} bytes")
+print(f'[+]----------------[BADCHARS]----------------[+]')
 
 hits = [(i, b) for i, b in enumerate(encoding) if b in badchars]
 print("[+] Clean" if not hits else
